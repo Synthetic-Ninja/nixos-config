@@ -78,6 +78,7 @@
   "workbench.secondarySideBar.defaultVisibility": "hidden",
   "editor.fontFamily": "JetBrains Mono",
   "editor.fontSize": 13,
-  "editor.selectionClipboard": false
+  "editor.selectionClipboard": false,
+  "chat.viewSessions.enabled": false
 
 }

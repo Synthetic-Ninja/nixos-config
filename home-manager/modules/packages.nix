@@ -13,5 +13,6 @@
     uv
     python313
     libreoffice
+    vanilla-dmz
   ];
 }

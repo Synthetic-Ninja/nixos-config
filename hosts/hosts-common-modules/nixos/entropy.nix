@@ -1,0 +1,4 @@
+{ ... }:
+{
+  programs.entropy.enable = true;
+}

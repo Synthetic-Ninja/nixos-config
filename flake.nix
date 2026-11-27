@@ -1,6 +1,6 @@
 {
   description = "NixOS configuration: desktop (x86_64) and macbook (UTM ARM64)";
- 
+
   nixConfig = {
     extra-substituters = [
       "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store"
@@ -33,6 +33,8 @@
       url = "github:sodiboo/niri-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    entropy.url = "github:ergohaven/entropy";
 
     nixpkgs-python37.url = "github:NixOS/nixpkgs/nixos-22.11";
     nixpkgs-python35.url = "github:NixOS/nixpkgs/nixos-20.03";
@@ -82,10 +84,10 @@
         };
     in {
       nixosConfigurations = lib.mapAttrs makeSystem hosts;
-    
+
       devShells = import ./dev/shells.nix {
         inherit inputs;
-        
+
         systems = lib.unique (
          builtins.map (host: host.system) (builtins.attrValues hosts)
         );

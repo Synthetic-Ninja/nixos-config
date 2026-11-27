@@ -185,6 +185,9 @@ widget_order = [
     rotation = 0.0
     type = "clock"
 
+[osd.kinds]
+keyboard_layout = false
+
 [shell.animation]
 speed = 2.0000000298023224
 

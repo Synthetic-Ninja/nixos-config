@@ -8,5 +8,6 @@
     ./thunar.nix
     ./cache-mirrors.nix
     ./shell.nix
+    ./entropy.nix
   ];
 }
