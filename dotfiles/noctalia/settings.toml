@@ -1,4 +1,4 @@
-config_version = 19
+config_version = 20
 
 [bar.default]
 end = [
@@ -202,10 +202,16 @@ wallpaper_scheme = "m3-rainbow"
 directory = "/home/sintet/nixos-config/assets/wallpaper"
 
     [wallpaper.default]
-    path = "/home/sintet/nixos-config/assets/wallpaper/earth-wallpaper.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper3.jpg"
 
     [wallpaper.last]
-    path = "/home/sintet/nixos-config/assets/wallpaper/earth-wallpaper.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper3.jpg"
+
+    [wallpaper.monitors.DP-3]
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper3.jpg"
+
+    [wallpaper.monitors.DP-4]
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper3.jpg"
 
     [wallpaper.monitors.Virtual-1]
     path = "/home/sintet/nixos-config/assets/wallpaper/earth-wallpaper.jpg"
