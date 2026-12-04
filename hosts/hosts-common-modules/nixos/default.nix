@@ -9,5 +9,6 @@
     ./cache-mirrors.nix
     ./shell.nix
     ./entropy.nix
+    ./nix-ld.nix
   ];
 }

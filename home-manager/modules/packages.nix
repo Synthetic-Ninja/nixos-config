@@ -14,5 +14,7 @@
     python313
     libreoffice
     vanilla-dmz
+    ruff
+    mypy
   ];
 }

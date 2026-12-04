@@ -79,6 +79,8 @@
   "editor.fontFamily": "JetBrains Mono",
   "editor.fontSize": 13,
   "editor.selectionClipboard": false,
-  "chat.viewSessions.enabled": false
+  "chat.viewSessions.enabled": false,
+
+  "ruff.path": ["/etc/profiles/per-user/sintet/bin/ruff"]
 
 }

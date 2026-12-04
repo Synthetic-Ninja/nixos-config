@@ -202,16 +202,16 @@ wallpaper_scheme = "m3-rainbow"
 directory = "/home/sintet/nixos-config/assets/wallpaper"
 
     [wallpaper.default]
-    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper3.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper5.jpg"
 
     [wallpaper.last]
-    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper3.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper5.jpg"
 
     [wallpaper.monitors.DP-3]
-    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper3.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper5.jpg"
 
     [wallpaper.monitors.DP-4]
-    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper3.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper5.jpg"
 
     [wallpaper.monitors.Virtual-1]
     path = "/home/sintet/nixos-config/assets/wallpaper/earth-wallpaper.jpg"
