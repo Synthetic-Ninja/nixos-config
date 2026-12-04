@@ -41,7 +41,7 @@ tint_color = "#FFFFFF"
 tint_intensity = 0.0
 transition = [ "fade" ]
 transition_duration = 100
-wallpaper = "/home/sintet/nixos-config/assets/wallpaper/earth-wallpaper.jpg"
+wallpaper = "/home/sintet/nixos-config/assets/wallpaper/wallpaper1.jpg"
 
 [lockscreen_widgets]
 enabled = true
@@ -202,16 +202,16 @@ wallpaper_scheme = "m3-rainbow"
 directory = "/home/sintet/nixos-config/assets/wallpaper"
 
     [wallpaper.default]
-    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper5.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper1.jpg"
 
     [wallpaper.last]
-    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper5.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper1.jpg"
 
     [wallpaper.monitors.DP-3]
-    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper5.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper1.jpg"
 
     [wallpaper.monitors.DP-4]
-    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper5.jpg"
+    path = "/home/sintet/nixos-config/assets/wallpaper/wallpaper1.jpg"
 
     [wallpaper.monitors.Virtual-1]
     path = "/home/sintet/nixos-config/assets/wallpaper/earth-wallpaper.jpg"
